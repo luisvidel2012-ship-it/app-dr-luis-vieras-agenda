@@ -1,0 +1,16 @@
+{
+  "name": "Dr. Luis Vieras · Dolor y Anestesiología",
+  "short_name": "Dr. Vieras",
+  "description": "Medicina intervencionista en dolor, Antofagasta. Agende su evaluación.",
+  "lang": "es-CL",
+  "start_url": "./?utm_source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F8FF",
+  "theme_color": "#0B2A5B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
