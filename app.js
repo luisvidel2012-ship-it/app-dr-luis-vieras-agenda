@@ -124,7 +124,7 @@
 
   var url = (C.urlSitio || location.href.split("#")[0]);
   $("#btn-share").addEventListener("click", function () {
-    var data = { title: "Dr. Luis Vieras · Medicina intervencionista en dolor", text: "Dr. Luis Vieras, anestesiólogo, medicina intervencionista en dolor (Antofagasta).", url: url };
+    var data = { title: "Dr. Luis Vieras · Medicina intervencionista del dolor", text: "Dr. Luis Vieras, anestesiólogo, medicina intervencionista del dolor (Antofagasta).", url: url };
     if (navigator.share) { navigator.share(data).catch(function () {}); return; }
     if (navigator.clipboard) {
       navigator.clipboard.writeText(url).then(function () { msg.textContent = "Enlace copiado. Péguelo en un mensaje."; },

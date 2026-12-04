@@ -63,16 +63,13 @@ h1,h2,h3,p,li,summary,.btn{overflow-wrap:break-word}
 .hero{background:linear-gradient(180deg,#fff 55%,var(--celeste));overflow:hidden}
 .hero-in{max-width:1140px;margin:0 auto;padding:22px max(20px,env(safe-area-inset-left)) 34px;display:grid;grid-template-areas:"head" "pic" "body";gap:0 40px}
 .h-head{grid-area:head}
-.h-pic{grid-area:pic;position:relative;margin:6px -20px 0;height:300px;display:flex;justify-content:center;align-items:flex-end}
+.h-pic{grid-area:pic;position:relative;margin:10px 0 0;display:flex;justify-content:center}
 .h-body{grid-area:body}
 .hero h1{font-size:clamp(2.2rem,7vw,3rem);font-weight:700}
 .hero h1 .big{display:block;font-size:clamp(2.9rem,10vw,4.6rem);font-weight:800;line-height:1}
-.role{color:var(--marino);font-size:1.1rem;line-height:1.4}
-.arch{position:absolute;left:3%;right:3%;bottom:0;top:16%;border-radius:999px 999px 0 0;background:linear-gradient(160deg,var(--azul2),var(--azul) 55%,var(--profundo));overflow:hidden}
-.arch svg:first-child{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%}
-.arch path:first-child{fill:rgba(255,255,255,.10)}
-.arch path:last-child{fill:rgba(255,255,255,.14)}
-.h-pic img{position:relative;z-index:1;height:100%;width:auto;object-fit:contain;object-position:bottom}
+.role{display:block;margin-top:2px}
+.spec{display:block;font-size:clamp(1.3rem,5.2vw,1.65rem);font-weight:800;line-height:1.2;letter-spacing:-.01em;color:var(--azul)}
+.spec2{display:block;margin-top:4px;font-size:1.05rem;font-weight:600;color:var(--marino)}
 .h-body .lead{margin-top:20px;font-weight:500}
 .quick-t{margin-top:18px;font-size:1rem;color:var(--suave)}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
@@ -82,9 +79,8 @@ h1,h2,h3,p,li,summary,.btn{overflow-wrap:break-word}
   .hero-in{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"head pic" "body pic";align-items:end;padding-top:40px;padding-bottom:0}
   .h-head{align-self:end}
   .h-body{align-self:start;padding-bottom:56px}
-  .h-pic{margin:0 calc(-1 * max(20px,(100vw - 1140px)/2 + 20px)) 0 0;height:clamp(440px,64vh,580px);align-self:end}
-  .arch{left:4%;right:0;top:10%;border-radius:999px 0 0 0}
-  .btn-main{display:inline-flex;width:auto;min-width:280px}
+  .h-pic{margin:0;align-self:center;justify-content:flex-end}.portrait{width:min(100%,500px)}
+    .btn-main{display:inline-flex;width:auto;min-width:280px}
 }
 
 /* Qué tratamos: filas compactas, sin cajas */
@@ -194,3 +190,10 @@ summary:hover{color:var(--azul)}
 .ig-link[hidden]{display:none}
 .foot .ig-link{color:#fff;justify-content:center;margin-top:14px}
 .foot .ig-link svg{stroke:#fff}
+
+/* Retrato principal: foto original en forma de arco, sin retoques */
+.portrait{position:relative;width:min(100%,420px);aspect-ratio:1/1.08;border-radius:999px 999px 28px 28px;overflow:hidden;background:#0B1B27;box-shadow:0 26px 50px -24px rgba(11,42,91,.65),0 0 0 6px #fff,0 0 0 9px var(--cian)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.spec{text-wrap:balance}
+.ig-link{max-width:100%}
+.ig-link span{overflow-wrap:anywhere}

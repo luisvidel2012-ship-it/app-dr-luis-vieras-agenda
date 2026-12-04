@@ -11,7 +11,7 @@ window.CONFIG = {
 
   doctor: {
     nombre: "Dr. Luis Vieras",
-    titulo: "Anestesiología · Medicina intervencionista en dolor",
+    titulo: "Anestesiología · Medicina intervencionista del dolor",
     ciudad: "Antofagasta, Chile",
     colegioMedico: "38802-5",
     prestadorIndividual: "436839"
