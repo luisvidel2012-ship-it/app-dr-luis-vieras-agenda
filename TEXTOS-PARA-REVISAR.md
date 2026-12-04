@@ -17,7 +17,7 @@ Marcas:
 | 1.3 | «Anestesiología · Medicina intervencionista del dolor» | 📋 |
 | 1.4 | «Si su dolor lleva meses y no ha mejorado, conversemos las opciones.» | 📋 |
 | 1.5 | Botones: «Agendar evaluación» y «Qué tratamos» | 📋 / ✍️ |
-| 1.6 | Encabezado superior: «Dr. Luis Vieras · Anestesiología y Dolor» y botón «Señales de alarma» | ✍️ |
+| 1.6 | Encabezado superior: «Dr. Luis Vieras · Anestesiología y MEDICINA INTERVENCIONISTA DEL DOLOR» y botón «Señales de alarma» | ✍️ |
 
 ## 2. Qué tratamos
 
@@ -100,5 +100,5 @@ Marcas:
 |---|---|---|
 | 8.1 | «Si tiene pérdida de fuerza, adormecimiento entre las piernas, dificultad para orinar, fiebre con dolor de espalda, o síntomas nuevos tras un procedimiento, acuda a un servicio de urgencia o llame al SAMU 131. Esta página no atiende urgencias.» | 📋 |
 | 8.2 | «Contacto y compartir» · «Los números y direcciones de cada lugar están en la sección Agendar.» · botones «Guardar en mi pantalla de inicio» y «Compartir con un familiar» | ✍️ |
-| 8.3 | Pie: «Dr. Luis Vieras · Anestesiología y Tratamiento del Dolor» · «Dr. Luis Vieras · Anestesiología · Medicina intervencionista del dolor» | 📋 |
+| 8.3 | Pie: «Dr. Luis Vieras · Anestesiología y MEDICINA INTERVENCIONISTA DEL DOLOR» · «Dr. Luis Vieras · Anestesiología · Medicina intervencionista del dolor» | 📋 |
 | 8.4 | «Información educativa; no reemplaza una consulta médica. Por confidencialidad no se dan indicaciones médicas por WhatsApp.» | 📋 |

@@ -204,3 +204,10 @@ summary:hover{color:var(--azul)}
 /* Frase de especialidad siempre en mayúsculas */
 .caps{text-transform:uppercase;letter-spacing:.03em}
 .spec{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.1rem,4.6vw,1.4rem);line-height:1.25}
+.brand-txt small{font-size:.7rem;line-height:1.2;font-weight:600;max-width:15em}
+.brand-txt small .caps{letter-spacing:.01em}
+
+/* Encabezado: subtítulo solo en pantallas anchas; en celular la portada ya lo dice */
+.brand-txt small{display:none}
+@media(min-width:1500px){.brand-txt small{display:block;max-width:none;font-size:.72rem}}
+.spec2{margin-top:0;margin-bottom:2px}
