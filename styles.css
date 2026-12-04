@@ -191,9 +191,9 @@ summary:hover{color:var(--azul)}
 .foot .ig-link{color:#fff;justify-content:center;margin-top:14px}
 .foot .ig-link svg{stroke:#fff}
 
-/* Retrato principal: foto original en forma de arco, sin retoques */
-.portrait{position:relative;width:min(100%,420px);aspect-ratio:1/1.08;border-radius:999px 999px 28px 28px;overflow:hidden;background:#0B1B27;box-shadow:0 26px 50px -24px rgba(11,42,91,.65),0 0 0 6px #fff,0 0 0 9px var(--cian)}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+/* Retrato principal: foto original completa en marco rectangular sobrio, sin retoques */
+.portrait{position:relative;width:min(100%,440px);aspect-ratio:1122/1402;border-radius:14px;overflow:hidden;background:#0B1B27;box-shadow:0 22px 44px -22px rgba(11,42,91,.55)}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
 .spec{text-wrap:balance}
 .ig-link{max-width:100%}
 .ig-link span{overflow-wrap:anywhere}
