@@ -43,6 +43,10 @@
   var cont = $("#lugares");
   C.lugares.slice().sort(function (a, b) { return a.orden - b.orden; }).forEach(function (p) {
     var card = el("article", "place");
+    card.id = "lugar-" + p.orden;
+    var q = el("a", "chip", esc(p.nombre.replace(/ \(.*\)/, "").replace("Antofagasta", "").trim()));
+    q.href = "#lugar-" + p.orden;
+    $("#quick").appendChild(q);
     var dia = String(p.dia || "");
     var diaTxt = dia.charAt(0) === "[" ? "Día y horario: consulte al agendar" : dia;
     var h = '<span class="n" aria-hidden="true">' + p.orden + "</span>" +
@@ -60,7 +64,7 @@
     var tels = (p.telefonos || []).slice();
     if (p.telefonoFijo) tels.push(p.telefonoFijo);
     tels.forEach(function (t) {
-      var b = el("a", p.whatsapp ? "btn btn-ghost sm" : "btn btn-call", I.tel + "Llamar " + fmtTel(t));
+      var b = el("a", "btn btn-ghost sm", I.tel + "Llamar " + fmtTel(t));
       b.href = telHref(t);
       row.appendChild(b);
     });

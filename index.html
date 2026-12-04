@@ -22,36 +22,35 @@
 
 <header class="top" id="top">
   <a class="brand" href="#inicio" aria-label="Dr. Luis Vieras, inicio">
-    <span class="brand-mark" aria-hidden="true">LV</span>
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 22h9l3-7 4 14 3-9 2 2h7"/></svg></span>
     <span class="brand-txt"><strong>Dr. Luis Vieras</strong><small>Anestesiología y Dolor</small></span>
   </a>
+  <nav class="topnav" aria-label="Secciones">
+    <a href="#tratamos">Qué tratamos</a><a href="#consulta">Primera consulta</a><a href="#doctor">Sobre el doctor</a><a href="#faq">Preguntas</a><a href="#agendar" class="tn-cta">Agendar</a>
+  </nav>
   <a class="alarm-link" href="#urgencias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3Zm0 6v5m0 3v.01"/></svg>Señales de alarma</a>
 </header>
 
 <main>
 <!-- ============ INICIO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" aria-hidden="true">
-    <span class="blur b1"></span><span class="blur b2"></span><span class="blur b3"></span>
-    <svg class="wave-bg" viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M0 210C80 150 150 260 240 200S360 120 400 160V300H0Z"/></svg>
-  </div>
-  <div class="wrap hero-grid">
-    <div class="hero-text">
+  <div class="hero-in">
+    <div class="h-head">
       <p class="pill"><i></i>Antofagasta<i></i></p>
       <h1>Dr. Luis <span class="big">Vieras</span></h1>
       <svg class="underline" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 8c20-10 36 8 56 0s36-8 56 0 36 8 56 0 30-6 48-1"/></svg>
-      <p class="role"><strong>Anestesiología</strong> · Medicina intervencionista en dolor</p>
+      <p class="role"><strong>Anestesiología</strong><br>Medicina intervencionista en dolor</p>
+    </div>
+    <figure class="h-pic">
+      <div class="arch" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M0 80C90 30 170 120 260 70S380 20 400 40V300H0Z"/><path d="M0 150C100 100 180 190 280 140S370 100 400 120V300H0Z"/></svg><svg class="pulse" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 24h150l10-18 14 32 12-24 9 10h205"/></svg></div>
+      <img src="img/doctor-recorte.webp" alt="Dr. Luis Vieras, médico anestesiólogo, con uniforme clínico azul" width="596" height="900" fetchpriority="high">
+    </figure>
+    <div class="h-body">
       <p class="lead">Si su dolor lleva meses y no ha mejorado, conversemos las opciones.</p>
       <a class="btn btn-main" href="#agendar">Agendar evaluación</a>
-      <a class="btn btn-ghost" href="#tratamos">Qué tratamos</a>
+      <p class="quick-t">O vaya directo a su lugar de atención:</p>
+      <div class="quick" id="quick"></div>
     </div>
-    <figure class="photo">
-      <div class="photo-frame">
-        <svg class="ph" viewBox="0 0 200 240" aria-hidden="true"><circle cx="100" cy="86" r="42"/><path d="M20 240c0-56 36-84 80-84s80 28 80 84Z"/></svg>
-        <img src="img/doctor.jpg" alt="Dr. Luis Vieras, médico anestesiólogo" width="400" height="480" fetchpriority="high" onerror="this.remove()">
-      </div>
-      <svg class="pulse" viewBox="0 0 200 40" aria-hidden="true"><path d="M0 22h50l8-16 12 32 10-22 8 6h112"/></svg>
-    </figure>
   </div>
 </section>
 
@@ -92,6 +91,8 @@
   <div class="wrap">
     <p class="pill"><i></i>Primera consulta<i></i></p>
     <h2>Cómo es la <span class="acc">primera consulta</span></h2>
+    <div class="cols">
+    <div>
     <ol class="steps">
       <li><span class="num">1</span><div><strong>Evaluación</strong><p>Conversamos sobre su dolor y su historia, le examinamos y revisamos sus exámenes e imágenes.</p></div></li>
       <li><span class="num">2</span><div><strong>Decisión conjunta</strong><p>Le explicamos las opciones, sus beneficios, riesgos y límites, y decidimos juntos.</p></div></li>
@@ -102,22 +103,27 @@
       <ul class="ticks"><li>Exámenes</li><li>Imágenes (resonancia, scanner, radiografías)</li><li>Lista de medicamentos que usa</li></ul>
     </div>
 
-    <h3 class="sub">Cómo trabajo</h3>
+    </div>
+    <div>
+    <h3 class="sub first-sub">Cómo trabajo</h3>
     <ul class="commit">
       <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/></svg></span><div><strong>Explicar antes de actuar</strong><span>Con lenguaje claro, incluidos riesgos y límites.</span></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12l5 5L21 6"/></svg></span><div><strong>Decidir juntos</strong><span>La decisión se toma con usted.</span></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 15c1-.3 2-.3 3-.3 3 0 5 2 5 5"/></svg></span><div><strong>Coordinar con su equipo de salud</strong><span>Con su médico tratante y otros profesionales.</span></div></li>
     </ul>
+    </div>
+    </div>
   </div>
 </section>
 
 <!-- ============ AGENDAR ============ -->
-<section class="sec" id="agendar">
+<section class="sec band-blue" id="agendar">
   <div class="wrap">
     <p class="pill"><i></i>Dónde agendar<i></i></p>
     <h2>Agende su <span class="acc">evaluación</span></h2>
     <p class="lead">Elija el lugar de atención. En Clínica Austral y Centro Médico Magallanes se agenda por WhatsApp con el mensaje ya escrito; en Clínica Bupa, llamando al centro.</p>
     <div id="lugares" class="places" aria-live="polite"></div>
+    <p class="alarm-line">¿Síntomas de alarma? <a href="#urgencias">Vea aquí cuándo acudir a urgencia</a></p>
   </div>
 </section>
 
@@ -130,12 +136,14 @@
 
     <div class="seals">
       <div><b>2008</b><span>Médico</span></div>
-      <div><b>2012</b><span>Médico anestesiólogo</span></div>
-      <div><b>2023</b><span>Director, Unidad de Dolor Intervencionista</span></div>
-      <div><b>2026</b><span>Secretario, Comité de Dolor Crónico e Intervencional, SACH</span></div>
+      <div><b>2012</b><span>Anestesiólogo</span></div>
+      <div><b>2023</b><span>Director Unidad de Dolor</span></div>
+      <div><b>2026</b><span>Secretario Comité SACH</span></div>
     </div>
 
-    <h3 class="sub">Trayectoria</h3>
+    <div class="cols">
+    <div>
+    <h3 class="sub first-sub">Trayectoria</h3>
     <ol class="timeline">
       <li><time>Desde 2008</time><p>Médico. Anestesiólogo desde 2012 (título obtenido en Venezuela).</p></li>
       <li><time>Desde 2023</time><p>Director de la Unidad de Dolor Intervencionista, Centro Oncológico del Norte. Jefe de Pabellón y anestesiólogo de braquiterapia en el mismo centro.</p></li>
@@ -143,7 +151,9 @@
       <li><time>2026</time><p>Secretario del Comité de Dolor Crónico e Intervencional de la Sociedad de Anestesiología de Chile (SACH).</p></li>
     </ol>
 
-    <h3 class="sub">Formación en dolor</h3>
+    </div>
+    <div>
+    <h3 class="sub first-sub">Formación en dolor</h3>
     <ul class="forma">
       <li><b>2019</b> Máster en Dolor, Universidad de Valencia</li>
       <li><b>2023</b> Postgrado CAIDBA, Universidad Nacional de La Plata</li>
@@ -151,6 +161,8 @@
       <li><b>2025-26</b> Curso anual de intervencionismo en dolor, Pain Institute of Spain, Madrid</li>
     </ul>
     <p class="micro">Técnicas guiadas por fluoroscopía y ecografía.</p>
+    </div>
+    </div>
 
     <div class="card reg">
       <h3>Registros</h3>
