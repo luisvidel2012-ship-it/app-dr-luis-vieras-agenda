@@ -11,9 +11,7 @@ window.CONFIG = {
     titulo: "Anestesiología · Medicina intervencionista en dolor",
     ciudad: "Antofagasta, Chile",
     colegioMedico: "38802-5",
-    prestadorIndividual: "436839", // [verificar]
-    // [verificar enlace] consulta pública de prestadores individuales
-    urlSuperSalud: "https://rnpi.superdesalud.gob.cl/"
+    prestadorIndividual: "436839"
   },
 
   // Mensaje precargado de WhatsApp. {lugar} se reemplaza por el nombre del lugar.
@@ -26,7 +24,7 @@ window.CONFIG = {
     { orden: 1, nombre: "Clínica Austral", dia: "Lunes desde las 17:30 hrs",
       direccion: "Manuel Antonio Matta 1819, Antofagasta",
       whatsapp: "56996604288", telefonoFijo: "552425659" },
-    { orden: 2, nombre: "Centro Médico Magallanes", dia: "[día y horario: confirmar]",
+    { orden: 2, nombre: "Centro Médico Magallanes", dia: "Martes desde las 17:30 hrs",
       direccion: "Gral. Manuel Baquedano 50, Antofagasta",
       whatsapp: "56972103618", horarioCentro: "09:00-13:00 y 15:00-19:00" },
     { orden: 3, nombre: "Clínica Bupa Antofagasta (Edificio Pukará)", dia: "Martes desde las 17:30 hrs",

@@ -21,12 +21,9 @@ Archivos en `qr/`: `qr-azul-marino.svg/.png`, `qr-negro.png`, `tarjeta-9x5.pdf/.
 Solo un contador anónimo sin cookies (Plausible o Cloudflare Web Analytics): se agrega una línea `<script>` en `index.html`. No identifica personas.
 
 ## Pendientes antes de publicar
-- [ ] **Foto**: guardar como `img/doctor.jpg` (vertical 4:5, scrubs azules). Hoy se ve una silueta de reemplazo. Subir también una versión para `img/og.jpg` (1200×630) con la foto.
 - [ ] **URL final** del sitio (el QR actual apunta a la URL supuesta de GitHub Pages).
-- [ ] **Centro Médico Magallanes**: día y horario del Dr. (`dia` en `config.js`; hoy dice «consulte al agendar»).
 - [ ] Confirmar **cómo se presenta el título** de anestesiólogo según su registro en Superintendencia de Salud.
-- [ ] Verificar **N.º de prestador individual** (436839) y el **enlace de consulta pública** (`urlSuperSalud`).
-- [ ] Confirmar cada **procedimiento** de la lista y revisar los textos de **Preguntas frecuentes** (son redacción nueva, sobria; reemplazar por los textos ya revisados de su web).
+- [ ] Revisar los textos en `TEXTOS-PARA-REVISAR.md`. Confirmar cada **procedimiento** de la lista y revisar los textos de **Preguntas frecuentes** (son redacción nueva, sobria; reemplazar por los textos ya revisados de su web).
 - [ ] Probar los botones desde un teléfono real (WhatsApp, llamar, Cómo llegar).
 - [ ] Confirmar teléfonos: Austral fijo 55 242 5659; Bupa 600 712 0020 y 55 323 0905 (se asumió código 55 de Antofagasta).
 - [ ] Tipografía y colores salen de la paleta del prompt; **no se pudo comparar con las láminas** (no se adjuntaron). Ajustar variables en `styles.css` (`:root`).

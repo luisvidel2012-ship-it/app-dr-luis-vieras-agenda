@@ -75,7 +75,6 @@
   // ---------- Registros ----------
   $("#cm").textContent = C.doctor.colegioMedico;
   $("#pi").textContent = C.doctor.prestadorIndividual;
-  $("#supersalud").href = C.doctor.urlSuperSalud;
 
   // ---------- Menú inferior: sección activa ----------
   var links = [].slice.call(document.querySelectorAll(".tabbar a"));
