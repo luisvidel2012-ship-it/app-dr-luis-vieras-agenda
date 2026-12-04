@@ -31,7 +31,7 @@ Marcas:
 | 2.6 | **Dolor neuropático**: «Ardor, corriente, neuralgias; dolor posterior a cirugía o a herpes.» | 📋 |
 | 2.7 | **Dolor de cabeza y cara refractario**: «Cefaleas y neuralgias que no ceden con el tratamiento habitual.» | ✍️ |
 | 2.8 | **Síndrome de dolor regional complejo**: «Dolor intenso y persistente en un brazo o una pierna.» | ✍️ |
-| 2.9 | **Dolor miofascial y fracturas vertebrales**: «Contracturas dolorosas y dolor por fractura de vértebras.» | ✍️ |
+| 2.9 | **Dolor miofascial**: «Dolor muscular persistente, con contracturas y puntos dolorosos.» (se quitaron fracturas vertebrales a pedido del Dr.) | ✍️ |
 | 2.10 | **Dolor oncológico (dolor por cáncer)**: «Tratamiento intervencionista del dolor por cáncer, incluido el que no ha cedido con el tratamiento médico. En coordinación con su equipo oncológico.» | 📋 (corregido por el Dr.) |
 
 ## 3. Procedimientos (tarjetas desplegables)
