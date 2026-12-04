@@ -66,7 +66,7 @@ Marcas:
 | 5.1 | «Elija el lugar de atención. En Clínica Austral y Centro Médico Magallanes se agenda por WhatsApp con el mensaje ya escrito; en Clínica Bupa, llamando al centro.» | ✍️ |
 | 5.2 | **Clínica Austral**: Lunes desde las 17:30 hrs · Manuel Antonio Matta 1819 · WhatsApp +56 9 9660 4288 · fijo 55 242 5659 | 📋 |
 | 5.3 | **Centro Médico Magallanes**: Martes desde las 17:30 hrs · Gral. Manuel Baquedano 50 · WhatsApp +56 9 7210 3618 · horario del centro 09:00-13:00 y 15:00-19:00 | 📋 |
-| 5.4 | **Clínica Bupa (Edificio Pukará)**: Martes desde las 17:30 hrs · Manuel Antonio Matta 1868 · 600 712 0020 y 55 323 0905 · «Agende llamando al centro.» | 📋 |
+| 5.4 | **Clínica Bupa (Edificio Pukará)**: Miércoles desde las 17:00 hrs · Manuel Antonio Matta 1868, Edificio Pukará, **2.º piso** · 600 712 0020 y 55 323 0905 · «Agende llamando al centro.» | 📋 |
 | 5.5 | Mensaje de WhatsApp: «Hola, quisiera agendar una evaluación con el Dr. Luis Vieras en [lugar]. Mi nombre es: ___. Previsión: ___. Teléfono de contacto: ___.» | 📋 |
 | 5.6 | Aviso: «No envíe exámenes ni datos de salud por este medio.» | 📋 |
 

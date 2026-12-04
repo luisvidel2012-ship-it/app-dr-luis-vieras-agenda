@@ -27,8 +27,8 @@ window.CONFIG = {
     { orden: 2, nombre: "Centro Médico Magallanes", dia: "Martes desde las 17:30 hrs",
       direccion: "Gral. Manuel Baquedano 50, Antofagasta",
       whatsapp: "56972103618", horarioCentro: "09:00-13:00 y 15:00-19:00" },
-    { orden: 3, nombre: "Clínica Bupa Antofagasta (Edificio Pukará)", dia: "Martes desde las 17:30 hrs",
-      direccion: "Manuel Antonio Matta 1868, Edificio Pukará, Antofagasta",
+    { orden: 3, nombre: "Clínica Bupa Antofagasta (Edificio Pukará)", dia: "Miércoles desde las 17:00 hrs",
+      direccion: "Manuel Antonio Matta 1868, Edificio Pukará, Antofagasta", piso: "2.º piso",
       whatsapp: null, telefonos: ["6007120020", "553230905"] }
   ]
 };

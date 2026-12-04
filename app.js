@@ -48,7 +48,8 @@
     var h = '<span class="n" aria-hidden="true">' + p.orden + "</span>" +
       "<h3>" + esc(p.nombre) + "</h3>" +
       '<p class="dia">' + esc(diaTxt) + "</p>" +
-      '<p class="dir">' + I.map + "<span>" + esc(p.direccion) + "</span></p>";
+      '<p class="dir">' + I.map + "<span>" + esc(p.direccion) +
+      (p.piso ? '<strong class="piso">' + esc(p.piso) + "</strong>" : "") + "</span></p>";
     if (p.horarioCentro) h += '<p class="hor">Horario del centro: ' + esc(p.horarioCentro) + "</p>";
     card.innerHTML = h;
     var row = el("div", "btn-row");
