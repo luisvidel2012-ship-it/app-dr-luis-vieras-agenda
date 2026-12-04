@@ -7,7 +7,7 @@ window.CONFIG = {
   urlSitio: "https://luisvidel2012-ship-it.github.io/app-dr-luis-vieras-agenda/",
 
   // Usuario de Instagram del Dr. (sin @). Mientras esté vacío, los enlaces a Instagram no se muestran.
-  instagram: "",
+  instagram: "drluisvieras_dolorcronico",
 
   doctor: {
     nombre: "Dr. Luis Vieras",
