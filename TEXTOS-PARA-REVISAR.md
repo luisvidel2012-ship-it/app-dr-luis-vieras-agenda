@@ -30,7 +30,7 @@ Marcas:
 | 2.5 | **Dolor articular**: «Rodilla, cadera, hombro y articulación sacroilíaca.» | 📋 |
 | 2.6 | **Dolor neuropático**: «Ardor, corriente, neuralgias; dolor posterior a cirugía o a herpes.» | 📋 |
 | 2.7 | **Dolor de cabeza y cara refractario**: «Cefaleas y neuralgias que no ceden con el tratamiento habitual.» | ✍️ |
-| 2.8 | **Síndrome de dolor regional complejo**: «Dolor intenso y persistente en un brazo o una pierna.» | ✍️ |
+| 2.8 | **Síndrome de dolor regional complejo**: «Dolor intenso y persistente en un brazo o una pierna, a menudo después de una lesión o cirugía, con cambios de color, temperatura o hinchazón.» | ✍️ |
 | 2.9 | **Dolor miofascial**: «Dolor muscular persistente, con contracturas y puntos dolorosos.» (se quitaron fracturas vertebrales a pedido del Dr.) | ✍️ |
 | 2.10 | **Dolor oncológico (dolor por cáncer)**: «Tratamiento intervencionista del dolor por cáncer, incluido el que no ha cedido con el tratamiento médico. En coordinación con su equipo oncológico.» | 📋 (corregido por el Dr.) |
 
@@ -39,9 +39,9 @@ Marcas:
 | N.º | Texto | Origen |
 |---|---|---|
 | 3.1 | «Todos se realizan guiados por fluoroscopía (rayos X) o ecografía. No todas las personas son candidatas; eso se define en la evaluación.» | 📋 |
-| 3.2 | **Radiofrecuencia convencional y pulsada**: «Una aguja fina lleva energía de radiofrecuencia hasta un nervio que transmite dolor, para disminuir esa señal. Incluye la radiofrecuencia del ganglio de la raíz dorsal. Se usa en dolor de columna, articular y neuropático seleccionado.» | ✍️ |
+| 3.2 | **Radiofrecuencia convencional y pulsada**: «Con una aguja fina se aplica energía de radiofrecuencia sobre el nervio que transmite el dolor, para disminuir esa señal. Incluye la radiofrecuencia del ganglio de la raíz dorsal. Se usa en casos seleccionados de dolor de columna, articular y neuropático.» | ✍️ |
 | 3.3 | **Bloqueos diagnósticos y terapéuticos**: «Inyección de anestésico local, a veces con corticoide, en un punto preciso: epidurales, facetarios, sacroilíacos, de nervios periféricos, del ganglio estrellado y del ganglio impar. Ayudan a identificar de dónde viene el dolor y a tratarlo.» | ✍️ |
-| 3.4 | **Neurólisis del plexo celíaco y de nervios esplácnicos**: «Procedimiento para el dolor abdominal profundo, frecuente en algunas enfermedades oncológicas. Busca disminuir la señal de dolor que viaja por esos nervios.» | ✍️ |
+| 3.4 | **Neurólisis del plexo celíaco y de nervios esplácnicos**: «Procedimiento para el dolor abdominal alto causado por cáncer, por ejemplo de páncreas, cuando los medicamentos no bastan. Busca disminuir la señal de dolor que viaja por esos nervios.» | ✍️ |
 | 3.5 | **Sistemas de infusión intratecal (bombas)**: «Un pequeño dispositivo entrega medicamento directamente en el espacio que rodea la médula, en dosis muy bajas. Se evalúa en dolor intenso que no responde a otras alternativas.» | ✍️ |
 | 3.6 | ~~Neuromodulación~~ (eliminado a pedido del Dr.) | — |
 | 3.7 | **Procedimientos de neuroeje**: «Procedimientos que se realizan en la columna, en torno a la médula espinal, con técnicas guiadas por imagen.» (se quitó vertebroplastia) | ✍️ |
@@ -51,7 +51,7 @@ Marcas:
 
 | N.º | Texto | Origen |
 |---|---|---|
-| 4.1 | Paso 1, **Evaluación**: «Conversamos su historia, examinamos y revisamos sus exámenes e imágenes.» | ✍️ |
+| 4.1 | Paso 1, **Evaluación**: «Conversamos sobre su dolor y su historia, le examinamos y revisamos sus exámenes e imágenes.» | ✍️ |
 | 4.2 | Paso 2, **Decisión conjunta**: «Le explicamos las opciones, sus beneficios, riesgos y límites, y decidimos juntos.» | ✍️ |
 | 4.3 | Paso 3, **Procedimiento, si corresponde**: «Solo si es adecuado para usted y firma el consentimiento informado.» | ✍️ |
 | 4.4 | Qué traer: «Exámenes · Imágenes (resonancia, scanner, radiografías) · Lista de medicamentos que usa» | 📋 / ✍️ |
