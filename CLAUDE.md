@@ -28,7 +28,7 @@ Usar con criterio, para mejorar sin recargar:
 ## Criterios de diseño
 1. Primero celular: botones grandes (mínimo 48 px de alto), texto legible (mínimo 17 px), buen contraste. Pensar en pacientes mayores.
 2. La acción principal, agendar por WhatsApp, siempre a la vista.
-3. Lo innovador viene de detalles propios de la marca (olas, pulso, arco, microanimaciones) y no de efectos genéricos.
+3. Lo innovador viene de detalles propios de la marca (olas, arco, logo, microanimaciones) y no de efectos genéricos.
 4. Respetar `prefers-reduced-motion`: toda animación debe poder desactivarse.
 5. Accesibilidad: foco visible, `alt` en imágenes, etiquetas para lectores de pantalla, semántica HTML correcta.
 6. Lenguaje de comunicación médica responsable: no prometer curas ni resultados, no usar testimonios ni «antes y después». Los textos clínicos nuevos se dejan en `TEXTOS-PARA-REVISAR.md` para revisión del doctor.
