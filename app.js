@@ -77,6 +77,15 @@
     cont.appendChild(card);
   });
 
+  // ---------- Instagram (se muestra solo si config.js tiene el usuario) ----------
+  var ig = String(C.instagram || "").replace(/^@/, "").replace(/^https?:\/\/(www\.)?instagram\.com\//, "").replace(/[\/?].*$/, "");
+  if (/^[A-Za-z0-9._]{1,30}$/.test(ig)) {
+    var igUrl = "https://www.instagram.com/" + ig + "/";
+    ["#ig-hero", "#ig-contact", "#ig-foot"].forEach(function (s) { var e = $(s); e.href = igUrl; e.hidden = false; });
+    $("#ig-contact-t").textContent = "Instagram @" + ig;
+    $("#ig-foot-t").textContent = "@" + ig;
+  }
+
   // ---------- Registros ----------
   $("#cm").textContent = C.doctor.colegioMedico;
   $("#pi").textContent = C.doctor.prestadorIndividual;

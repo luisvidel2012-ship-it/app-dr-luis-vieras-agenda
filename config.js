@@ -6,6 +6,9 @@ window.CONFIG = {
   // URL final del sitio (la misma que lleva el QR, sin "?utm_source=qr")
   urlSitio: "https://luisvidel2012-ship-it.github.io/app-dr-luis-vieras-agenda/",
 
+  // Usuario de Instagram del Dr. (sin @). Mientras esté vacío, los enlaces a Instagram no se muestran.
+  instagram: "",
+
   doctor: {
     nombre: "Dr. Luis Vieras",
     titulo: "Anestesiología · Medicina intervencionista en dolor",
