@@ -1,7 +1,7 @@
-const V = "dr-vieras-v9";
+const V = "dr-vieras-v10";
 const ARCHIVOS = ["./", "index.html", "styles.css", "app.js", "config.js", "manifest.webmanifest",
   "fonts/montserrat-latin.woff2", "fonts/montserrat-latin-ext.woff2",
-  "img/doctor-recorte.webp", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
+  "img/doctor-recorte.webp", "img/logo-icono.webp", "img/logo-icono-blanco.webp", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
