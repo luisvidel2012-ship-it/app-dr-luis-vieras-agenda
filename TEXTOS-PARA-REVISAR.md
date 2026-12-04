@@ -43,8 +43,8 @@ Marcas:
 | 3.3 | **Bloqueos diagnósticos y terapéuticos**: «Inyección de anestésico local, a veces con corticoide, en un punto preciso: epidurales, facetarios, sacroilíacos, de nervios periféricos, del ganglio estrellado y del ganglio impar. Ayudan a identificar de dónde viene el dolor y a tratarlo.» | ✍️ |
 | 3.4 | **Neurólisis del plexo celíaco y de nervios esplácnicos**: «Procedimiento para el dolor abdominal profundo, frecuente en algunas enfermedades oncológicas. Busca disminuir la señal de dolor que viaja por esos nervios.» | ✍️ |
 | 3.5 | **Sistemas de infusión intratecal (bombas)**: «Un pequeño dispositivo entrega medicamento directamente en el espacio que rodea la médula, en dosis muy bajas. Se evalúa en dolor intenso que no responde a otras alternativas.» | ✍️ |
-| 3.6 | **Neuromodulación**: «Estimulación eléctrica suave de nervios o de la médula espinal para modificar la forma en que el dolor es percibido. Se considera en dolor crónico seleccionado, tras una evaluación cuidadosa.» | ✍️ |
-| 3.7 | **Vertebroplastia y procedimientos de neuroeje**: «Vertebroplastia: se refuerza una vértebra fracturada. Los procedimientos de neuroeje se realizan en la columna y en torno a la médula espinal, con técnicas guiadas por imagen.» | ✍️ |
+| 3.6 | ~~Neuromodulación~~ (eliminado a pedido del Dr.) | — |
+| 3.7 | **Procedimientos de neuroeje**: «Procedimientos que se realizan en la columna, en torno a la médula espinal, con técnicas guiadas por imagen.» (se quitó vertebroplastia) | ✍️ |
 | 3.8 | «Todo procedimiento requiere consentimiento informado, que se explica antes de realizarlo.» | ✍️ |
 
 ## 4. Primera consulta y Cómo trabajo
@@ -80,7 +80,7 @@ Marcas:
 | 6.4 | «Desde 2023: Director de la Unidad de Dolor Intervencionista, Centro Oncológico del Norte. Jefe de Pabellón y anestesiólogo de braquiterapia en el mismo centro.» | 📋 |
 | 6.5 | «Desde 2025: Clínica Bupa Antofagasta.» | 📋 |
 | 6.6 | «2026: Secretario del Comité de Dolor Crónico e Intervencional de la Sociedad de Anestesiología de Chile (SACH).» | 📋 |
-| 6.7 | Formación: Máster en Dolor, U. de Valencia (2019) · Postgrado CAIDBA, U. Nacional de La Plata (2023) · Experto en Intervencionismo y Radiofrecuencia, UFV/SEMDOR (2023) · Pain Institute of Spain (2025-26) · Taller con cadáver, Madrid (2026) | 📋 |
+| 6.7 | Formación: Máster en Dolor, U. de Valencia (2019) · Postgrado CAIDBA, U. Nacional de La Plata (2023) · Experto en Intervencionismo y Radiofrecuencia, UFV/SEMDOR (2023) · Curso anual de intervencionismo en dolor, Pain Institute of Spain, Madrid (2025-26) | 📋 (corregido por el Dr.) |
 | 6.8 | «Técnicas guiadas por fluoroscopía y ecografía.» | 📋 |
 | 6.9 | Registros: «Colegio Médico N.º 38802-5 · Prestador individual N.º 436839 en la Superintendencia de Salud» | 📋 |
 
