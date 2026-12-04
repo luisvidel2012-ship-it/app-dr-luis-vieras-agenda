@@ -51,10 +51,10 @@ Marcas:
 
 | N.º | Texto | Origen |
 |---|---|---|
-| 4.1 | Paso 1, **Evaluación**: «Conversamos sobre su dolor y su historia, le examinamos y revisamos sus exámenes e imágenes.» | ✍️ |
+| 4.1 | Paso 1, **Evaluación**: «Conversamos sobre su dolor y su historia, hacemos el examen físico y revisamos sus exámenes e imágenes.» | ✍️ |
 | 4.2 | Paso 2, **Decisión conjunta**: «Le explicamos las opciones, sus beneficios, riesgos y límites, y decidimos juntos.» | ✍️ |
 | 4.3 | Paso 3, **Procedimiento, si corresponde**: «Solo si es adecuado para usted y firma el consentimiento informado.» | ✍️ |
-| 4.4 | Qué traer: «Exámenes · Imágenes (resonancia, scanner, radiografías) · Lista de medicamentos que usa» | 📋 / ✍️ |
+| 4.4 | Qué traer: «Exámenes · Imágenes (resonancia, escáner, radiografías) · Lista de medicamentos que usa» | 📋 / ✍️ |
 | 4.5 | **Explicar antes de actuar**: «Con lenguaje claro, incluidos riesgos y límites.» | ✍️ |
 | 4.6 | **Decidir juntos**: «La decisión se toma con usted.» | ✍️ |
 | 4.7 | **Coordinar con su equipo de salud**: «Con su médico tratante y otros profesionales.» | ✍️ |
@@ -64,9 +64,9 @@ Marcas:
 | N.º | Texto | Origen |
 |---|---|---|
 | 5.1 | «Elija el lugar de atención. En Clínica Austral y Centro Médico Magallanes se agenda por WhatsApp con el mensaje ya escrito; en Clínica Bupa, llamando al centro.» | ✍️ |
-| 5.2 | **Clínica Austral**: Lunes desde las 17:30 hrs · Manuel Antonio Matta 1819 · WhatsApp +56 9 9660 4288 · fijo 55 242 5659 | 📋 |
-| 5.3 | **Centro Médico Magallanes**: Martes desde las 17:30 hrs · Gral. Manuel Baquedano 50 · WhatsApp +56 9 7210 3618 · horario del centro 09:00-13:00 y 15:00-19:00 | 📋 |
-| 5.4 | **Clínica Bupa (Edificio Pukará)**: Miércoles desde las 17:00 hrs · Manuel Antonio Matta 1868, Edificio Pukará, **2.º piso** · 600 712 0020 y 55 323 0905 · «Agende llamando al centro.» | 📋 |
+| 5.2 | **Clínica Austral**: Lunes desde las 17:30 h · Manuel Antonio Matta 1819 · WhatsApp +56 9 9660 4288 · fijo 55 242 5659 | 📋 |
+| 5.3 | **Centro Médico Magallanes**: Martes desde las 17:30 h · Gral. Manuel Baquedano 50 · WhatsApp +56 9 7210 3618 · horario del centro 09:00-13:00 y 15:00-19:00 | 📋 |
+| 5.4 | **Clínica Bupa (Edificio Pukará)**: Miércoles desde las 17:00 h · Manuel Antonio Matta 1868, Edificio Pukará, **2.º piso** · 600 712 0020 y 55 323 0905 · «Agende llamando al centro.» | 📋 |
 | 5.5 | Mensaje de WhatsApp: «Hola, quisiera agendar una evaluación con el Dr. Luis Vieras en [lugar]. Mi nombre es: ___. Previsión: ___. Teléfono de contacto: ___.» | 📋 |
 | 5.6 | Aviso: «No envíe exámenes ni datos de salud por este medio.» | 📋 |
 
@@ -92,7 +92,7 @@ Marcas:
 | 7.2 | **¿Cuánto dura?** «Depende del procedimiento y de cada persona. En la evaluación se le explica cuánto tiempo toma y cuánto tiempo necesitará de recuperación.» | ✍️ |
 | 7.3 | **¿Cuáles son los riesgos?** «Todo procedimiento tiene riesgos, como sangrado, infección, reacción a los medicamentos, molestia temporal o, de forma poco frecuente, lesión de un nervio. Se explican antes y se firma un consentimiento informado.» | ✍️ |
 | 7.4 | **¿Cómo me preparo?** «Traiga exámenes, imágenes y su lista de medicamentos. Antes de un procedimiento recibirá indicaciones personalizadas (por ejemplo sobre ayuno o ciertos medicamentos). No suspenda ningún medicamento por su cuenta.» | ✍️ |
-| 7.5 | **¿Puedo consultar por WhatsApp mi caso?** «No. El WhatsApp es solo para agendar. Por confidencialidad no se dan indicaciones médicas ni se reciben exámenes por ese medio.» | ✍️ |
+| 7.5 | **¿Puedo consultar mi caso por WhatsApp?** «No. El WhatsApp es solo para agendar. Por confidencialidad no se dan indicaciones médicas ni se reciben exámenes por ese medio.» | ✍️ |
 
 ## 8. Señales de alarma, contacto y pie
 

@@ -1,4 +1,4 @@
-const V = "dr-vieras-v17";
+const V = "dr-vieras-v18";
 const ARCHIVOS = ["./", "index.html", "styles.css", "app.js", "config.js", "manifest.webmanifest",
   "fonts/montserrat-latin.woff2", "fonts/montserrat-latin-ext.woff2",
   "img/doctor-recorte-azul.webp", "img/doctor-recorte-azul-700.webp", "img/logo-icono.webp", "img/logo-icono-blanco.webp", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];

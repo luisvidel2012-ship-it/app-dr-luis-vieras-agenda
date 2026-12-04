@@ -24,13 +24,13 @@ window.CONFIG = {
 
   // Orden exacto de aparición. Bupa no tiene WhatsApp: solo llamada.
   lugares: [
-    { orden: 1, nombre: "Clínica Austral", dia: "Lunes desde las 17:30 hrs",
+    { orden: 1, nombre: "Clínica Austral", dia: "Lunes desde las 17:30 h",
       direccion: "Manuel Antonio Matta 1819, Antofagasta",
       whatsapp: "56996604288", telefonoFijo: "552425659" },
-    { orden: 2, nombre: "Centro Médico Magallanes", dia: "Martes desde las 17:30 hrs",
+    { orden: 2, nombre: "Centro Médico Magallanes", dia: "Martes desde las 17:30 h",
       direccion: "Gral. Manuel Baquedano 50, Antofagasta",
       whatsapp: "56972103618", horarioCentro: "09:00-13:00 y 15:00-19:00" },
-    { orden: 3, nombre: "Clínica Bupa Antofagasta (Edificio Pukará)", dia: "Miércoles desde las 17:00 hrs",
+    { orden: 3, nombre: "Clínica Bupa Antofagasta (Edificio Pukará)", dia: "Miércoles desde las 17:00 h",
       direccion: "Manuel Antonio Matta 1868, Edificio Pukará, Antofagasta", piso: "2.º piso",
       whatsapp: null, telefonos: ["6007120020", "553230905"] }
   ]
