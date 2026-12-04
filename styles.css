@@ -191,9 +191,12 @@ summary:hover{color:var(--azul)}
 .foot .ig-link{color:#fff;justify-content:center;margin-top:14px}
 .foot .ig-link svg{stroke:#fff}
 
-/* Retrato principal: foto original completa en marco rectangular sobrio, sin retoques */
-.portrait{position:relative;width:min(100%,440px);aspect-ratio:1122/1402;border-radius:14px;overflow:hidden;background:#0B1B27;box-shadow:0 22px 44px -22px rgba(11,42,91,.55)}
-.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+/* Retrato principal: recorte de la persona sobre el azul de la marca (rectángulo sobrio, sin arco) */
+.portrait{position:relative;width:min(100%,440px);aspect-ratio:1122/1402;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,var(--azul2),var(--azul) 55%,var(--profundo));box-shadow:0 22px 44px -22px rgba(11,42,91,.55)}
+.portrait::before,.portrait::after{content:"";position:absolute;left:-5%;width:110%;height:34%;background-repeat:no-repeat;background-size:100% 100%;pointer-events:none}
+.portrait::before{bottom:18%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C60 20 120 80 200 50S340 20 400 50V100H0Z' fill='%23fff' fill-opacity='.10'/%3E%3C/svg%3E")}
+.portrait::after{bottom:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40C70 70 130 10 210 40S340 70 400 35V100H0Z' fill='%2322C7E8' fill-opacity='.18'/%3E%3C/svg%3E")}
+.portrait img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:bottom;display:block}
 .spec{text-wrap:balance}
 .ig-link{max-width:100%}
 .ig-link span{overflow-wrap:anywhere}
