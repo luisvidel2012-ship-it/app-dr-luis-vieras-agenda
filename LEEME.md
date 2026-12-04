@@ -4,7 +4,7 @@ Sitio estático (HTML/CSS/JS). Sin cookies, sin formularios, sin analítica. Se 
 
 ## Publicar (GitHub Pages, gratis)
 1. En GitHub: repositorio → **Settings → Pages**.
-2. *Source*: «Deploy from a branch», rama `main` (o la que use), carpeta `/ (root)`. Guardar.
+2. *Source*: «Deploy from a branch», rama `claude/zen-dijkstra-2rsb8v` (la rama principal actual del repositorio), carpeta `/ (root)`. Guardar.
 3. En 1–2 minutos queda en `https://<usuario>.github.io/app-dr-luis-vieras-agenda/`.
 4. Si la URL final es distinta (dominio propio, Netlify, Cloudflare Pages): cámbiela en `config.js` (`urlSitio`) y en `index.html` (`og:image`), y regenere el QR (abajo).
 *Netlify / Cloudflare Pages:* arrastre la carpeta completa al panel «Deploy».
