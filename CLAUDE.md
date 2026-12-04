@@ -11,7 +11,7 @@ Sitio estático (HTML, CSS y JavaScript sin build) que funciona como PWA y se ab
 - Rendimiento: imágenes en `.webp`, sin librerías pesadas. Páginas rápidas en celulares de gama media.
 
 ## Identidad visual (ya definida en `styles.css`, variables en `:root`)
-- Colores (manual de marca): blanco, texto `#224968`, turquesa `#24B4B1` en el botón principal y detalles, azul `#488BC9` en degradados y en el arco de la portada. Para texto pequeño se usan versiones más oscuras (`--azul`, `--cian-osc`) que cumplen contraste AA. Si la paleta cambia, el comentario al inicio de `styles.css` es la fuente de verdad.
+- Colores: el Dr. Vieras eligió la paleta original (no la turquesa del manual de marca): azul médico `#1E6FE0`/`#3BA3FF`, marino `#0B2A5B` en títulos, cian `#22C7E8` en detalles y botón principal naranja `#FF8A3D`. Su logo del manual de marca se usa tal cual, sin recolorear. El comentario al inicio de `styles.css` y las variables de `:root` son la fuente de verdad.
 - Tipografía: Montserrat (800 en títulos, 400/500 en texto).
 - Motivos: arco azul con olas, franja con olas, foto del doctor recortada y el logo del brand book. Se quitaron los símbolos de electrocardiograma: no volver a ponerlos.
 - Tono: sobrio y cercano. Una consulta médica seria, sin exageraciones.
